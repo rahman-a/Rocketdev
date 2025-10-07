@@ -1,0 +1,74 @@
+{
+  "auth": {
+    "success": {
+      "user_logged_in": "تم تسجيل دخول المستخدم بنجاح",
+      "user_logged_out": "تم تسجيل خروج المستخدم بنجاح"
+    },
+    "error": {
+      "email_already_exist": "عنوان البريد الإلكتروني موجود بالفعل، يرجى اختيار عنوان آخر",
+      "username_already_exist": "اسم المستخدم موجود بالفعل، يرجى اختيار اسم آخر",
+      "phone_already_exist": "رقم الهاتف موجود بالفعل، يرجى اختيار رقم آخر",
+      "wrong_password_checker": "يجب أن تتبع كلمة المرور القواعد التالية: الطول من 8 إلى 10 أحرف / تحتوي على حرف كبير واحد على الأقل / تحتوي على حرف صغير واحد على الأقل / تحتوي على رقم واحد على الأقل / تحتوي على رمز خاص واحد على الأقل [#?!@$%^&*-]",
+      "unauthenticated": "غير مصرح",
+      "user_not_found": "المستخدم غير موجود",
+      "email_pass_incorrect": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+      "account_not_active": "الحساب غير نشط، يرجى التواصل مع الإدارة",
+      "email_not_verified": "البريد الإلكتروني غير مفعل، يرجى تفعيل بريدك الإلكتروني"
+    }
+  },
+  "user": {
+    "success": {
+      "password_changed": "تم تغيير كلمة المرور بنجاح",
+      "pass_reset_link_sent": "تم إرسال رابط إعادة التعيين إلى بريدك الإلكتروني",
+      "pass_resetted": "تمت إعادة تعيين كلمة المرور بنجاح",
+      "email_verifiation_link_sent": "تم إرسال رابط التحقق إلى بريدك الإلكتروني",
+      "email_verified": "تم التحقق من البريد الإلكتروني بنجاح",
+      "role_created": "تم إنشاء الدور {{role}} بنجاح",
+      "role_updated": "تم تحديث الدور {{role}} بنجاح",
+      "user_already_set_as_role": "{{username}} معين بالفعل كـ {{role}}",
+      "role_assigned_to_user": "تم تعيين الدور {{role}} إلى {{username}}",
+      "user_info_updated": "تم تحديث بيانات المستخدم بنجاح",
+      "user_has_activated": "تم تفعيل حساب المستخدم بنجاح",
+      "user_has_deactivated": "تم حظر حساب المستخدم بنجاح"
+    },
+    "error": {
+      "pass_not_match": "كلمات المرور غير متطابقة",
+      "user_not_found": "المستخدم غير موجود",
+      "old_password_incorrect": "كلمة المرور القديمة غير صحيحة",
+      "provide_valid_email": "يرجى تقديم عنوان بريد إلكتروني صالح",
+      "email_not_linked_account": "البريد الإلكتروني غير مرتبط بأي حساب",
+      "provide_valid_token": "يرجى تقديم رمز صالح",
+      "provide_valid_pass": "يرجى تقديم كلمة مرور صالحة",
+      "token_invalid_expired": "الرمز غير صالح أو منتهي الصلاحية",
+      "email_already_verified": "تم التحقق من البريد الإلكتروني مسبقًا",
+      "role_already_created": "الدور {{role}} تم إنشاؤه مسبقًا",
+      "permission_invalid_ids": "الأذونات تحتوي على معرف غير صالح [ {{ids}} ]",
+      "provide_valid_role_id": "يرجى تقديم معرف دور صالح",
+      "provide_valid_user_id": "يرجى تقديم معرف مستخدم صالح",
+      "role_not_found": "الدور غير موجود",
+      "provide_your_username": "يرجى تقديم اسم المستخدم الخاص بك",
+      "provide_the_permission_id": "يرجى تقديم id الخاص بالإذن",
+      "Invalid_resource_name": "اسم المورد غير صالح",
+      "actions_contains_invalid_type": "الإجراءات تحتوي على نوع غير صالح",
+      "actions_must_be_provided_as_an_array": "يجب تقديم الإجراءات كمصفوفة",
+      "provide_the_permissions_for_the_role": "يرجى تقديم الأذونات لهذا الدور",
+      "provide_a_valid_role_name": "يرجى تقديم اسم دور صالح",
+      "Either_id_or_resource_must_be_provided": "يجب تقديم إما المعرف أو المورد",
+      "passwords_don't_match": "كلمات المرور غير متطابقة",
+      "provide_current_password": "يرجى تقديم كلمة المرور الحالية الخاصة بك",
+      "provide_full_name": "يرجى تقديم اسمك الكامل",
+      "provide_valid_string": "يرجى تقديم البيانات كسلسلة نصية",
+      "provide_at_least_one_field": "يرجى إرسال حقل واحد على الأقل لتحديث البيانات",
+      "provide_valid_field": "يرجى تقديم حقل صالح [ {{field}} ]"
+    }
+  },
+  "general": {
+    "success": {},
+    "error": {
+      "not_allowed": "غير مسموح بمعالجة هذا الطلب",
+      "not_allowed_by_cors": "غير مسموح به بسبب سياسات CORS",
+      "format_not_supported": "{{format}} الصيغة غير مدعومة",
+      "url_not_found": "{{url}} غير موجود"
+    }
+  }
+}

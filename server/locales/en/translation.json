@@ -1,0 +1,75 @@
+{
+  "auth": {
+    "success": {
+      "user_logged_in": "user has logged in successfully",
+      "user_logged_out": "user has logged out successfully"
+    },
+    "error": {
+      "email_already_exist": "Email Address Already exist, please choose another one",
+      "username_already_exist": "Username Already exist, please choose another one",
+      "phone_already_exist": "Phone number Already exist, please choose another one",
+      "wrong_password_checker": "Password must follow those roles / length of password will be from 8 to 10 / contain at least one uppercase / contain at least one smallcase / contain at least one number / contain at least one special character [#?!@$%^&*-]",
+      "unauthenticated": "Unauthenticated",
+      "user_not_found": "User not found",
+      "email_pass_incorrect": "E-mail or Password is incorrect",
+      "account_not_active": "The Account is not active, please contact adminstration",
+      "email_not_verified": "The email is not verified, please verify your email"
+    }
+  },
+  "user": {
+    "success": {
+      "password_changed": "Password has been changed Successfully",
+      "pass_reset_link_sent": "'Reset link has been sent to your email",
+      "pass_resetted": "Password has been reset Successfully",
+      "email_verifiation_link_sent": "Verification link has been sent to your email",
+      "email_verified": "Email has been verified Successfully",
+      "role_created": "Role {{role}} has been created successfully",
+      "role_updated": "Role {{role}} has been updated successfully",
+      "user_already_set_as_role": "{{username}} already set as {{role}}",
+      "role_assigned_to_user": "Role {{role}} has been assigned to {{username}}",
+      "user_info_updated": "User information has been updated successfully",
+      "user_has_activated": "User has been activated successfully",
+      "user_has_deactivated": "User has been blocked successfully"
+    },
+    "error": {
+      "pass_not_match": "Passwords do not match",
+      "user_not_found": "User not found",
+      "old_password_incorrect": "Old password is incorrect",
+      "provide_valid_email": "Please, provide a valid E-mail address",
+      "email_not_linked_account": "Email isn't asscoiated with any account",
+      "provide_valid_token": "Please, provide a valid token",
+      "provide_valid_pass": "Please, provide a valid password",
+      "token_invalid_expired": "Token is invalid or expired",
+      "email_already_verified": "Email is already verified",
+      "role_already_created": "Role {{role}} already created",
+      "permission_invalid_ids": "Permissions contains invalid id [ {{ids}} ]",
+      "provide_valid_role_id": "please, provide a valid role id",
+      "provide_valid_user_id": "Please, provide a valid user id",
+      "role_not_found": "Role not found",
+      "provide_your_username": "Please provide your username",
+      "provide_the_permission_id": "Please provide the permission id",
+      "Invalid_resource_name": "Invalid resource name",
+      "actions_contains_invalid_type": "actions contains invalid type",
+      "actions_must_be_provided_as_an_array": "actions must be provided as an array",
+      "provide_the_permissions_for_the_role": "Please, provide the permissions for the role",
+      "provide_a_valid_role_name": "Please, provide a valid role name",
+      "Either_id_or_resource_must_be_provided": "Either id or resource must be provided",
+      "passwords_don't_match": "passwords don't match",
+      "provide_current_password": "Please, provide your current password",
+      "provide_full_name": "Please, provide your full name",
+      "provide_valid_string": "Please provide data as string",
+      "provide_at_least_one_field": "Please provide at least one field to update",
+      "provide_valid_field": "Please provide a valid field: [ {{field}} ]"
+    }
+  },
+  "general": {
+    "success": {},
+    "error": {
+      "not_allowed": "Not allowed to handle that request",
+      "not_allowed_by_cors": "Not allowed by CORS",
+      "format_not_supported": "{{format}} format not supported",
+      "url_not_found": "Not Found - {{url}}",
+      "too_many_requests": "Too many requests, please try again later"
+    }
+  }
+}

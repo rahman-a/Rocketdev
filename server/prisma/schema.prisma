@@ -1,0 +1,114 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                             String    @id @default(cuid())
+  username                       String    @unique
+  email                          String    @unique
+  password                       String
+  full_name                      String?
+  avatar                         String?
+  phone                          String?   @unique
+  id_doc                         Asset?    @relation("user_id", fields: [idAssetId], references: [id])
+  passport                       Asset?    @relation("user_passport", fields: [passportAssetId], references: [id])
+  email_verified_at              DateTime?
+  phone_verified_at              DateTime?
+  reset_token                    String?
+  reset_token_expiry             DateTime?
+  email_verifaction_token        String?
+  email_verifaction_token_expiry DateTime?
+  is_active                      Boolean   @default(true)
+  last_login                     DateTime?
+  roleId                         String?
+  role                           Role?     @relation(fields: [roleId], references: [id])
+  created_at                     DateTime  @default(now())
+  updated_at                     DateTime  @updatedAt
+  deleted_at                     DateTime?
+  idAssetId                      String?   @unique
+  passportAssetId                String?   @unique
+
+  @@index([email])
+  @@map("user")
+}
+
+model Role {
+  id          String       @id @default(cuid())
+  name        Roles        @unique
+  created_at  DateTime     @default(now())
+  updated_at  DateTime     @updatedAt
+  deleted_at  DateTime?
+  users       User[]
+  permissions Permission[]
+
+  @@map("role")
+}
+
+model Permission {
+  id         String    @id @default(cuid())
+  resource   Resource
+  actions    Actions[]
+  roles      Role[]
+  created_at DateTime  @default(now())
+  updated_at DateTime  @updatedAt
+  deleted_at DateTime?
+
+  @@map("permission")
+}
+
+model Asset {
+  id                   String    @id @default(cuid())
+  name                 String
+  url                  String
+  type                 AssetType @default(document)
+  azure_request_id     String?
+  cloudinary_asset_id  String?
+  cloudinary_public_id String?
+  s3_object_key        String?
+  created_at           DateTime  @default(now())
+  updated_at           DateTime  @updatedAt
+  user_id              User?     @relation("user_id")
+  user_passport        User?     @relation("user_passport")
+
+  @@map("asset")
+}
+
+enum Resource {
+  users
+  roles_permissions
+}
+
+enum Actions {
+  create
+  update
+  view
+  delete
+}
+
+enum Roles {
+  developer
+  super_admin
+  admin
+  accountant
+  service_provider
+  user
+}
+
+enum AssetType {
+  image
+  document
+  audio
+  vidoe
+}
